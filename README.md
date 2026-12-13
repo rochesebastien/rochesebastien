@@ -1,6 +1,6 @@
-<img align="center" width="100%" src="https://github.com/rochesebastien/rochesebastien/blob/main/projects.png">
+<img width="100%" src="banner.png" alt="Welcome to my github"/>
 
-## 🛠 Skills
+## Skills
 
 ### Backend
 
@@ -42,6 +42,9 @@
 
 <p><img src="https://sebastien-roche.fr/assets/icons/figma.svg" alt="" width="20" height="20"/>&nbsp;Figma &nbsp;&nbsp;&nbsp; <img src="https://sebastien-roche.fr/assets/icons/photoshop.svg" alt="" width="20" height="20"/>&nbsp;Photoshop &nbsp;&nbsp;&nbsp; <img src="https://sebastien-roche.fr/assets/icons/blender.svg" alt="" width="20" height="20"/>&nbsp;Blender &nbsp;&nbsp;&nbsp; <img src="https://sebastien-roche.fr/assets/icons/spline.svg" alt="" width="20" height="20"/>&nbsp;Spline</p>
 
-## 🔗 Links
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://sebastien-roche.fr/)
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebasti1roche/)
+## Links
+
+<p>
+  <a href="mailto:contact@sebastien-roche.fr"><img src="https://img.shields.io/badge/contact@sebastien--roche.fr-000?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjIiIHk9IjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxNiIgcng9IjIiLz48cGF0aCBkPSJtMiA2IDEwIDcgMTAtNyIvPjwvc3ZnPg%3D%3D" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/sebasti1roche/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuMiIvPjxyZWN0IHg9IjMiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjEyIi8%2BPHBhdGggZD0iTTkuNSA5aDMuOHYxLjdjLjYtMS4xIDItMiA0LTIgMy42IDAgNC41IDIuMyA0LjUgNS41VjIxaC00di02YzAtMS41LS4zLTIuOC0yLTIuOHMtMi4zIDEuMy0yLjMgMi44djZoLTR6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
+</p>
