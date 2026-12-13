@@ -44,7 +44,7 @@
 
 ## Links
 
-<p>
+<p align="center">
   <a href="mailto:contact@sebastien-roche.fr"><img src="assets/btn-email.svg" alt="contact@sebastien-roche.fr" height="56"/></a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/sebasti1roche/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="56"/></a>
